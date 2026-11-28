@@ -1,0 +1,100 @@
+/* =========================================================
+   BUTTONS (pill style)
+========================================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 2px solid transparent;
+    border-radius: var(--pill);
+    padding: 10px 22px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--green-dark);
+}
+
+.btn-secondary {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.btn-secondary:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.btn-outline {
+    background: var(--surface);
+    color: var(--green);
+    border-color: var(--green);
+}
+
+.btn-outline:hover {
+    background: var(--green-wash);
+}
+
+.btn-success {
+    background: var(--success);
+    color: #fff;
+}
+
+.btn-danger {
+    background: transparent;
+    color: var(--danger);
+    border-color: var(--danger);
+}
+
+.btn-danger:hover {
+    background: var(--danger);
+    color: #fff;
+}
+
+.btn-sm {
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* Icon-only button (save star) */
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 2px solid var(--line);
+    color: var(--muted);
+}
+
+.btn-icon:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.btn-icon.is-saved,
+.btn-save.is-saved {
+    background: var(--green-wash);
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.btn-icon.is-saved .icon {
+    fill: currentColor;
+}

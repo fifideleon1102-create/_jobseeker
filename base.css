@@ -1,0 +1,128 @@
+/* =========================================================
+   BASE: tokens, reset, typography
+   Theme: fresh green — malinis, maliwanag, pill buttons
+========================================================= */
+
+:root {
+    --bg: #f6faf7;
+    --surface: #ffffff;
+    --ink: #13261c;
+    --ink-soft: #2c3d33;
+    --muted: #5f6f66;
+    --line: #e2eae5;
+
+    --green: #1f8a4c;
+    --green-dark: #166b3a;
+    --green-wash: #e6f4eb;
+    --green-soft: #f1f9f3;
+
+    --yellow: #f5c13d;
+
+    --success: #1f8a4c;
+    --success-wash: #e6f4eb;
+    --danger: #c0392b;
+    --danger-wash: #fdeceA;
+    --info: #2867b2;
+    --info-wash: #e6effa;
+    --warn: #8a6100;
+    --warn-wash: #fff4d6;
+
+    --radius-sm: 8px;
+    --radius: 14px;
+    --radius-lg: 22px;
+    --pill: 999px;
+
+    --shadow: 0 1px 2px rgba(19, 38, 28, 0.04), 0 6px 20px rgba(19, 38, 28, 0.06);
+
+    --font: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+
+    --nav-h: 72px;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.55;
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid rgba(31, 138, 76, 0.45);
+    outline-offset: 2px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.kicker {
+    display: block;
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

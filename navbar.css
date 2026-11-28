@@ -1,0 +1,100 @@
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-container {
+    min-height: var(--nav-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.logo-text span {
+    color: var(--green);
+}
+
+.logo-mark {
+    width: 38px;
+    height: 38px;
+    color: var(--green);
+}
+
+#navLinks {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nav-main,
+.nav-auth,
+#guestNav,
+#userNav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-main {
+    margin: 0 auto;
+}
+
+.nav-main button {
+    background: transparent;
+    border: none;
+    color: var(--ink-soft);
+    padding: 9px 18px;
+    border-radius: var(--pill);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.nav-main button:hover {
+    color: var(--green);
+}
+
+.nav-main button.active {
+    background: var(--green);
+    color: #fff;
+}
+
+.nav-auth .btn {
+    min-width: 96px;
+}
+
+.mobile-menu {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--ink);
+    padding: 8px;
+}
+
+.mobile-menu .icon {
+    width: 26px;
+    height: 26px;
+}
