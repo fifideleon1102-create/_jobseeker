@@ -1,0 +1,77 @@
+<!-- =========================
+         JOBS PAGE
+    ========================== -->
+<section id="jobsPage" class="page hidden">
+
+    <div class="container">
+
+        <div class="page-heading">
+
+            <h1>Find your next job</h1>
+
+            <p>Filter by keyword, place, category or schedule. Results update as you type.</p>
+
+        </div>
+
+
+        <div class="filter-box">
+
+            <div class="filter-grid">
+
+                <div>
+                    <label for="filterKeyword">Keyword</label>
+                    <input class="form-control" id="filterKeyword" placeholder="e.g. React, cashier, nurse"
+                        oninput="filterJobs()">
+                </div>
+
+                <div>
+                    <label for="filterLocation">Location</label>
+                    <input class="form-control" id="filterLocation" placeholder="e.g. Manila" oninput="filterJobs()">
+                </div>
+
+                <div>
+                    <label for="filterCategory">Category</label>
+                    <select class="form-control" id="filterCategory" onchange="filterJobs()">
+                        <option value="">All categories</option>
+                        <option value="IT">IT & Development</option>
+                        <option value="Design">Design & Creative</option>
+                        <option value="Marketing">Marketing & Sales</option>
+                        <option value="Business">Business & Management</option>
+                        <option value="Finance">Finance & Accounting</option>
+                        <option value="Healthcare">Healthcare & Medical</option>
+                        <option value="Education">Education & Training</option>
+                        <option value="Engineering">Engineering & Technical</option>
+                        <option value="HR">Human Resources</option>
+                        <option value="Customer Service">Customer Service</option>
+                        <option value="Manufacturing">Manufacturing & Production</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="filterType">Employment type</label>
+                    <select class="form-control" id="filterType" onchange="filterJobs()">
+                        <option value="">All types</option>
+                        <option value="Full Time">Full time</option>
+                        <option value="Part Time">Part time</option>
+                        <option value="Remote">Remote</option>
+                        <option value="Internship">Internship</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button class="btn btn-secondary" onclick="clearFilters()">
+                Clear filters
+            </button>
+
+        </div>
+
+        <p id="resultCount" class="result-count"></p>
+
+        <div id="allJobs" class="job-grid">
+        </div>
+
+    </div>
+
+</section>
